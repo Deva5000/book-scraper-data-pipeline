@@ -56,8 +56,9 @@ scraper/
 **1. Clone the repository**
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd scraper
+git clone https://github.com/Deva5000/book-scraper-data-pipeline.git
+
+cd book-scraper-data-pipeline
 ```
 
 **2. Create a virtual environment**
