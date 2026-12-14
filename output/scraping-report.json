@@ -1,0 +1,10 @@
+{
+    "report_generated_at": "2026-12-14 17:15:00",
+    "total_books_discovered": 60,
+    "successfully_fetched_catalogue_pages": 3,
+    "valid_records": 60,
+    "invalid_records": 0,
+    "unique_urls": 60,
+    "duplicate_records": 0,
+    "total_errors": 0
+}
